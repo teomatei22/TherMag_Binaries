@@ -107,7 +107,7 @@ Materials live in `materials/default_materials.json`. Each entry can classify:
 ### Python
 
 - Python 3.10+
-- Packages in `requirements.txt` (PySide6, NumPy, psutil, matplotlib, pytest)
+- Packages in `requirements.txt` (PySide6, NumPy, matplotlib, pytest)
 
 ### External tools
 
