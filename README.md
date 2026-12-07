@@ -2,14 +2,14 @@
 
 ## TherMag App
 
-TherMag is a cross-platform GUI for setting up, running, and post-processing thermoelectric finite-element simulations with ElmerFEM. A temperature difference drives thermal and electrical transport in a sample surrounded by air, and the workflow extracts the resulting density currents and magnetic fields.
+TherMag is a cross-platform GUI for setting up, running, and post-processing thermoelectric finite-element simulations with ElmerFEM. A temperature difference drives thermal and electrical transport in a sample surrounded by air, and the workflow extracts the resulting current densities and magnetic fields.
 
 ## What It Does
 
 Work through the four toolbar panels:
 
-1. **Geometry** - Cylinder, prism, or sphere; full, hollow, layer-over-full, or layer-over-hollow. Dimensions are stored as SI lengths.
-2. **Simulation** - Temperature and electric boundary conditions, materials, and temperature driver (steady, harmonic, or sawtooth).
+1. **Geometry** - Cylinder, prism, or sphere; full, hollow, layer-over-full, or layer-over-hollow. 
+2. **Simulation** - Temperature and electric boundary conditions, materials, and temperature driver (steady, harmonic, or periodic ramps).
 3. **Results** - Select ParaView maps and probe extractions; set interior and exterior probe points.
 4. **Sweep** - Optional coefficient sweep of geometry parameters.
 
@@ -99,7 +99,7 @@ Materials live in `materials/default_materials.json`. Each entry can classify:
 
 - **Technical documentation (API):** open **[TherMag API](https://teomatei22.github.io/TherMag_Binaries/)** in a browser (click the link).
 
-- User manual: `docs/user_manual/user_manual.tex`
+- User manual: `docs/user_manual/user_manual.pdf`
 - In-app Help: control reference from the manual (preview **? Help** button)
 
 ## Requirements
